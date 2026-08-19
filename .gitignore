@@ -1,0 +1,23 @@
+# Next.js
+ecommerce_frontend/node_modules/
+ecommerce_frontend/.next/
+ecommerce_frontend/.env.local
+
+# Spring Boot
+backend/src/main/resources/application.properties
+backend/target/
+
+# Environment files
+.env.local
+*.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
